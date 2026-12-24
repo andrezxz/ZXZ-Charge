@@ -7,6 +7,9 @@ New-Item -ItemType Directory -Path $stage | Out-Null
 $out=New-Item -ItemType Directory -Path dist -Force
 $files='src','res','installer','tests','extension','Makefile','build.bat','README.md','LICENSE','scripts','docs'
 Copy-Item -LiteralPath $files -Destination $stage -Recurse
+$doc=Join-Path $stage 'README.md'
+$lines=Get-Content -LiteralPath $doc -Encoding utf8 | Where-Object { !($_.Contains('img.shields.io') -or $_.Contains('⬇ Baixar para Windows')) }
+[IO.File]::WriteAllLines($doc,[string[]]$lines,[Text.UTF8Encoding]::new($false))
 Push-Location $stage
 try {
     $id=[guid]::NewGuid().ToString('N')+[guid]::NewGuid().ToString('N')

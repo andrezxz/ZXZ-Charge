@@ -1,9 +1,9 @@
-ZXZ Charge 2.1.1
+ZXZ Charge 2.1.2
 Windows 10 e 11 • 64 bits
 
 INSTALAÇÃO
 
-Abra “Instalar ZXZ Charge 2.1.1 x64.exe”. Escolha se quer criar um atalho na área de trabalho e iniciar o aplicativo com o Windows. O instalador inclui o programa, a extensão opcional do YouTube Music, o guia, a licença e o código-fonte.
+Abra “Instalar ZXZ Charge 2.1.2 x64.exe”. Escolha se quer criar um atalho na área de trabalho e iniciar o aplicativo com o Windows. O instalador inclui o programa, a extensão opcional do YouTube Music, o guia, a licença e o código-fonte.
 
 Se já usa uma cópia portátil, clique com o botão direito no indicador e escolha “Sair” antes de instalar.
 
@@ -26,7 +26,7 @@ No painel, clique em Testar Hz e mova o DELUX em círculos por 5 segundos. O pic
 Abra a engrenagem ou clique com o botão direito no indicador.
 
 • Outros jogos permite configurar o CS2 e adicionar executáveis. Selecione o arquivo do jogo e a taxa. A regra vale pelo nome do executável, inclusive em outras pastas. O interruptor do Valorant controla somente aquele jogo.
-• Aparência permite trocar o tema, o tamanho do indicador e os dados visíveis. Verde indica carga normal, âmbar indica até 35% e coral indica o alerta configurado.
+• Aparência permite trocar o tema, o tamanho do indicador e os dados visíveis. A porcentagem fica branca na barra escura e preta na barra clara. Até 35%, fica âmbar. Ao atingir o alerta configurado, fica coral.
 • A economia opcional limita os perfis a 1.000 Hz com carga de até 20% sem carregamento. Vem desativada.
 • Avisos de frequência respeitam o silêncio em tela cheia e as notificações do Windows.
 • Atualizações → Comparar com instalador local compara a versão de um instalador escolhido, sem abrir o arquivo nem consultar a internet. A comparação não comprova a origem do arquivo.

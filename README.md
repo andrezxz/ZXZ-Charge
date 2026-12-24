@@ -10,7 +10,7 @@
 
 Aplicativo inteligente e leve, feito em **C++** para Windows 10 e 11. Acompanhe a porcentagem de bateria dos seus periféricos sem fio direto na barra de tarefas.
 
-**[⬇ Baixar para Windows x64](https://github.com/andrezxz/ZXZ-Charge/releases/download/v2.1.1/ZXZ-Charge-2.1.1-Windows-x64.exe)** · [Versões e verificação SHA-256](https://github.com/andrezxz/ZXZ-Charge/releases/latest) · [Relatar um problema](https://github.com/andrezxz/ZXZ-Charge/issues)
+**[⬇ Baixar para Windows x64](https://github.com/andrezxz/ZXZ-Charge/releases/download/v2.1.2/ZXZ-Charge-2.1.2-Windows-x64.exe)** · [Versões e verificação SHA-256](https://github.com/andrezxz/ZXZ-Charge/releases/latest) · [Relatar um problema](https://github.com/andrezxz/ZXZ-Charge/issues)
 
 ![Indicador de bateria e frequência na barra de tarefas](docs/barra.png)
 

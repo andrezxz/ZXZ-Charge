@@ -4,7 +4,24 @@
 namespace music { void Command(const char*) {} }
 int main() {
     TaskbarWidget item;
-    g_items.push_back({DeviceKind::Mouse, 50});
+    for(auto kind : {DeviceKind::Mouse, DeviceKind::Gamepad}) {
+        int w=0;
+        g_items={{kind,69}};
+        for(bool light : {false,true}) {
+            g_light=light;
+            auto pieces=item.Layout(w);
+            assert(pieces.size()>=2);
+            auto c=pieces[1].color;
+            int expected=light?0:255;
+            assert(c.r==expected && c.g==expected && c.b==expected);
+        }
+        g_light=false;
+        g_items[0].percent=35;
+        assert(item.Layout(w)[1].color.g==202);
+        g_items[0].low=true;
+        assert(item.Layout(w)[1].color.g==144);
+    }
+    g_items={{DeviceKind::Mouse, 50}};
     int bothWidth = 0, compactWidth = 0, musicWidth = 0, emptyWidth = 1;
     g_music.available = true;
     g_music.title = L"Uma música com um título grande para testar a largura";

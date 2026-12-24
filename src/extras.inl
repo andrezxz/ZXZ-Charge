@@ -117,7 +117,7 @@ std::wstring CompareVersion(const wchar_t* path) {
     if(!VerQueryValueW(data.data(),key,(void**)&name,&size) || !wcsstr(name,L"ZXZ Charge")) return L"Selecione um instalador do ZXZ Charge.";
     DWORD ms=info->dwFileVersionMS,ls=info->dwFileVersionLS;
     auto version=std::to_wstring(HIWORD(ms))+L"."+std::to_wstring(LOWORD(ms))+L"."+std::to_wstring(HIWORD(ls));
-    return L"Versão atual  2.1.1\nArquivo  "+version+L"\n\n"+(ms>0x20001 || (ms==0x20001 && ls>65536) ? L"Há uma versão mais recente." : L"O arquivo não é mais recente.");
+    return L"Versão atual  2.1.2\nArquivo  "+version+L"\n\n"+(ms>0x20001 || (ms==0x20001 && ls>131072) ? L"Há uma versão mais recente." : L"O arquivo não é mais recente.");
 }
 void PickFile(bool update) {
     wchar_t path[MAX_PATH]{};

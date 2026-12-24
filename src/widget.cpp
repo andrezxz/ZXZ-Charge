@@ -235,8 +235,7 @@ std::vector<Piece> TaskbarWidget::Layout(int& width) {
         const auto& it = g_items[i];
         const int a = it.dim && !it.pollingHz ? 155 : 255;
         const Rgb value = it.low ? (g_light ? Rgb{177, 30, 41} : Rgb{255, 144, 133}) :
-            it.percent < 0 ? fg : it.percent <= 35 ? (g_light ? Rgb{136,79,0} : Rgb{255,202,103}) :
-            (g_light ? Rgb{0,105,75} : Rgb{115,232,185});
+            it.percent >= 0 && it.percent <= 35 ? (g_light ? Rgb{136,79,0} : Rgb{255,202,103}) : fg;
         out.push_back({LoadDeviceIcon(it.kind, Px(18 + delta)), fg, a, Px(5)});
         if ((style::fields != 2 || !it.pollingHz) && (!it.text.empty() || it.percent >= 0)) {
             const auto label = it.text.empty() ? std::to_wstring(it.percent) + L"%" : it.text;

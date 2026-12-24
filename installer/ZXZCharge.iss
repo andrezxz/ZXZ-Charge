@@ -1,4 +1,4 @@
-#define AppVersion "2.1.1"
+#define AppVersion "2.1.2"
 [Setup]
 AppId={{7BE4D08B-5908-46F8-B8B5-6D81DFEFEB18}
 AppName=ZXZ Charge

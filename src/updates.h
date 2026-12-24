@@ -3,7 +3,7 @@
 #include <winhttp.h>
 #include <string>
 namespace updates {
-constexpr DWORD current = (2u<<20)|(1u<<10)|1u;
+constexpr DWORD current = (2u<<20)|(1u<<10)|2u;
 inline std::wstring project, page;
 inline bool restricted=false;
 inline bool Configure() {
@@ -99,7 +99,7 @@ inline DWORD PrivateLatest() {
 inline DWORD Latest() {
     if(project.empty()) return 0;
     if(restricted) return PrivateLatest();
-    Http session{WinHttpOpen(L"ZXZ-Charge/2.1.1",WINHTTP_ACCESS_TYPE_AUTOMATIC_PROXY,nullptr,nullptr,0)};
+    Http session{WinHttpOpen(L"ZXZ-Charge/2.1.2",WINHTTP_ACCESS_TYPE_AUTOMATIC_PROXY,nullptr,nullptr,0)};
     if(!session.h || !WinHttpSetTimeouts(session.h,4000,4000,4000,5000)) return 0;
     Http host{WinHttpConnect(session.h,L"api.github.com",INTERNET_DEFAULT_HTTPS_PORT,0)};
     if(!host.h) return 0;
