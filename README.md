@@ -1,28 +1,31 @@
-# ZXZ Charge
+# ⚡ ZXZ Charge
 
-**Bateria e polling rate na barra de tarefas do Windows 10 e 11 x64.**
+**A bateria dos seus periféricos à vista. O mouse pronto para cada jogo.**
 
-[Baixar o instalador](../../releases/latest) · [Histórico de versões](../../releases) · [Relatar um problema](../../issues)
+Aplicativo inteligente e leve, feito em **C++** para Windows 10 e 11. Acompanhe a porcentagem de bateria dos seus periféricos sem fio direto na barra de tarefas.
 
-![Painel com perfil de 8.000 Hz](docs/painel.png) ![Tema claro](docs/claro.png)
+**[⬇ Baixar para Windows x64](https://github.com/andrezxz/ZXZ-Charge/releases/download/v2.1.1/ZXZ-Charge-2.1.1-Windows-x64.exe)** · [Versões e verificação SHA-256](https://github.com/andrezxz/ZXZ-Charge/releases/latest) · [Relatar um problema](https://github.com/andrezxz/ZXZ-Charge/issues)
+
+![Indicador de bateria e frequência na barra de tarefas](docs/barra.png)
+
+## Funcionalidades
+
+- **🔋 Bateria e alertas** — Veja a carga de mouses, teclados, fones e controles compatíveis. Escolha quando receber um aviso de bateria baixa.
+- **🎮 Perfis por jogo** — Escolha 1.000, 2.000, 4.000 ou 8.000 Hz para cada jogo. Ao minimizar, fechar ou trocar de janela, o mouse volta a 1.000 Hz.
+- **📊 Teste de movimento** — Mova o mouse por cinco segundos para ver o pico de eventos por segundo registrado pelo Windows.
+- **🍃 Economia de bateria** — Se quiser, limite a frequência a 1.000 Hz quando a carga chegar a 20%.
+- **🎨 Personalização** — Escolha entre quatro temas e ajuste o tamanho e as informações do indicador.
+- **🎵 Miniplayer opcional** — Controle o YouTube Music pela barra de tarefas com a extensão incluída.
+
+> A troca automática e o teste exigem um mouse e um receptor compatíveis com o aplicativo. O suporte a 8.000 Hz por si só não garante compatibilidade. A leitura de bateria funciona em mais dispositivos.
 
 ## Instalação
 
-Abra o instalador da versão mais recente e selecione os atalhos desejados. Se já usa uma cópia portátil, escolha **Sair** no menu da barra antes de instalar. O instalador inclui o código-fonte e a licença. A instalação é por usuário. Não é necessário ter Python ou Node.js para usar o aplicativo.
+1. Baixe o instalador acima. Se já usa uma cópia portátil, escolha **Sair** no menu antes de instalar.
+2. Execute o arquivo e escolha se deseja iniciar o aplicativo com o Windows. O instalador ainda não possui assinatura digital.
+3. Clique no indicador para abrir o painel. Use a engrenagem para personalizar a barra e configurar seus jogos.
 
-![Exemplo do indicador](docs/barra.png)
-
-Clique no indicador para abrir o painel. A engrenagem e o botão direito abrem as configurações.
-
-| Recurso | Como usar |
-| --- | --- |
-| Valorant | Selecione 1.000, 2.000, 4.000 ou 8.000 Hz. Ao sair do jogo ou perder o foco, a taxa volta a 1.000 Hz. |
-| Outros jogos | Escolha o CS2 ou adicione um executável. A identificação usa o nome do arquivo. |
-| Testar Hz | Mova o mouse em círculos por cinco segundos. O resultado é o pico de eventos de movimento recebidos por segundo. |
-| Bateria | Ajuste os alertas por dispositivo ou ative o limite opcional de 1.000 Hz com até 20% de carga. |
-| Aparência | Escolha o tema, o tamanho e os dados que aparecem na barra. |
-
-A troca de frequência foi implementada para o **DELUX M900 Pro 8K** com receptor compatível. Outros dispositivos podem oferecer apenas a leitura de bateria. Consulte a [lista de referência do projeto original](https://github.com/krisgfx9/Wireless-Device-Battery-Monitor#supported-devices).
+O instalador inclui o código-fonte e a licença. A instalação é por usuário e dispensa Python e Node.js.
 
 ## Privacidade e atualizações
 
