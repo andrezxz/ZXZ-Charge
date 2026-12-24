@@ -1,5 +1,11 @@
 # ⚡ ZXZ Charge
 
+[![Open Source · GPL v3+](https://img.shields.io/badge/Open_Source-GPL_v3%2B-198754?style=flat&logo=opensourceinitiative&logoColor=white)](https://github.com/andrezxz/ZXZ-Charge/blob/main/LICENSE)
+[![Versão mais recente](https://img.shields.io/github/v/release/andrezxz/ZXZ-Charge?label=vers%C3%A3o&color=7957D5&logo=github)](https://github.com/andrezxz/ZXZ-Charge/releases/latest)
+[![Downloads do instalador](https://img.shields.io/github/downloads/andrezxz/ZXZ-Charge/total?filter=*.exe&label=downloads&color=087E8B)](https://github.com/andrezxz/ZXZ-Charge/releases)
+[![Windows 10 e 11 x64](https://img.shields.io/badge/Windows-10_%7C_11_x64-0078D4?style=flat)](#instalação)
+[![C++17](https://img.shields.io/badge/C%2B%2B-17-00599C?logo=cplusplus&logoColor=white)](https://github.com/andrezxz/ZXZ-Charge/tree/main/src)
+
 **A bateria dos seus periféricos à vista. O mouse pronto para cada jogo.**
 
 Aplicativo inteligente e leve, feito em **C++** para Windows 10 e 11. Acompanhe a porcentagem de bateria dos seus periféricos sem fio direto na barra de tarefas.
