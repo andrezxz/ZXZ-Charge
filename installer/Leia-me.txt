@@ -1,0 +1,51 @@
+ZXZ Charge 2.1.1
+Windows 10 e 11 • 64 bits
+
+INSTALAÇÃO
+
+Abra “Instalar ZXZ Charge 2.1.1 x64.exe”. Escolha se quer criar um atalho na área de trabalho e iniciar o aplicativo com o Windows. O instalador inclui o programa, a extensão opcional do YouTube Music, o guia, a licença e o código-fonte.
+
+Se já usa uma cópia portátil, clique com o botão direito no indicador e escolha “Sair” antes de instalar.
+
+NA BARRA DE TAREFAS
+
+O indicador mostra a bateria e, quando disponível, a frequência do mouse. Um raio indica carregamento. A cor coral indica bateria baixa. A frequência de 1 kHz equivale a 1.000 Hz.
+
+Clique no indicador para abrir o painel. Use a engrenagem ou o botão direito para configurar dispositivos, monitores, alertas e música. Para fechar só o painel, clique no X ou pressione Esc. Para encerrar o programa, escolha “Sair” no menu.
+
+POLLING RATE NO VALORANT
+
+Com o DELUX M900 Pro 8K e o receptor compatível conectados, abra o painel e clique na taxa desejada. Você pode escolher 1.000, 2.000, 4.000 ou 8.000 Hz. Ao selecionar uma taxa, a troca automática fica ativa. A escolha é salva na sua conta do Windows.
+
+Quando o jogo perde o foco, é minimizado ou fecha, a taxa volta para 1.000 Hz. Use o interruptor ao lado de “Polling rate no Valorant” para pausar a troca. Outros periféricos podem oferecer apenas informações de bateria.
+
+NOVIDADES DA VERSÃO 2.1
+
+No painel, clique em Testar Hz e mova o DELUX em círculos por 5 segundos. O pico medido em eventos por segundo depende dos movimentos recebidos pelo Windows. O teste usa a taxa atual fora do jogo. “Enviado ao receptor” confirma o envio USB, sem confirmar a taxa física. Se houver erro, confira o receptor e reconecte-o.
+
+Abra a engrenagem ou clique com o botão direito no indicador.
+
+• Outros jogos permite configurar o CS2 e adicionar executáveis. Selecione o arquivo do jogo e a taxa. A regra vale pelo nome do executável, inclusive em outras pastas. O interruptor do Valorant controla somente aquele jogo.
+• Aparência permite trocar o tema, o tamanho do indicador e os dados visíveis. Verde indica carga normal, âmbar indica até 35% e coral indica o alerta configurado.
+• A economia opcional limita os perfis a 1.000 Hz com carga de até 20% sem carregamento. Vem desativada.
+• Avisos de frequência respeitam o silêncio em tela cheia e as notificações do Windows.
+• Atualizações → Comparar com instalador local compara a versão de um instalador escolhido, sem abrir o arquivo nem consultar a internet. A comparação não comprova a origem do arquivo.
+
+ATUALIZAÇÕES
+
+O instalador compartilhável não inclui credenciais nem uma conta de distribuição. Compare um arquivo local pelo menu Atualizações. Em instalações com canal configurado, a verificação diária avisa quando há uma versão mais recente. A instalação exige uma ação sua.
+
+YOUTUBE MUSIC • OPCIONAL
+
+Ative o miniplayer no menu do aplicativo. A extensão fica em %LOCALAPPDATA%\Programs\ZXZ Charge\extension na instalação padrão. Para usá-la, abra chrome://extensions ou edge://extensions, ative o modo do desenvolvedor e carregue a pasta “extension” como extensão sem compactação. Recarregue a aba do YouTube Music. A integração usa uma conexão local com o navegador.
+
+REMOÇÃO
+
+Em Configurações do Windows, abra Aplicativos, procure ZXZ Charge e escolha Desinstalar. Se adicionou a extensão ao navegador, remova-a também no gerenciador de extensões.
+
+CRÉDITOS
+
+Adaptação do Wireless Device Battery Monitor, de krisgfx9 e colaboradores.
+https://github.com/krisgfx9/Wireless-Device-Battery-Monitor
+GNU GPL v3 ou posterior. O diretório de instalação inclui LICENSE.txt e codigo-fonte.zip.
+Instalador criado com o Inno Setup.

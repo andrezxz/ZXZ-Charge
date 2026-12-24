@@ -1,0 +1,37 @@
+name: Windows x64
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: windows-2025
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - name: Preparar LLVM-MinGW e Inno Setup
+        shell: pwsh
+        run: |
+          function Expand-Checked($url,$sha,$dir) {
+            $zip = Join-Path $env:RUNNER_TEMP "$dir.zip"
+            Invoke-WebRequest $url -OutFile $zip
+            if ((Get-FileHash $zip).Hash -ne $sha) { throw "Hash inesperado em $dir" }
+            Expand-Archive $zip (Join-Path $env:RUNNER_TEMP $dir)
+          }
+          Expand-Checked 'https://github.com/mstorsjo/llvm-mingw/releases/download/20261215/llvm-mingw-20261215-ucrt-x86_64.zip' '3a8a99a53ba23f48e8f9c41214e3170a97aeb1b0b7d9dd2eb4e2c514669a2797' 'llvm'
+          Expand-Checked 'https://api.nuget.org/v3-flatcontainer/tools.innosetup/6.7.3/tools.innosetup.6.7.3.nupkg' 'F780898E402FF80612CC8D9FCB8C6E02932BD1CB4C900FFDAA31F9341CFB49F4' 'inno'
+          "$env:RUNNER_TEMP\llvm\llvm-mingw-20261215-ucrt-x86_64\bin" >> $env:GITHUB_PATH
+      - name: Compilar, testar e empacotar
+        shell: pwsh
+        run: ./scripts/package.ps1 -Compiler "$env:RUNNER_TEMP\inno\tools\ISCC.exe"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: ZXZ-Charge-Windows-x64
+          path: dist/
+          if-no-files-found: error
+          retention-days: 14
+
